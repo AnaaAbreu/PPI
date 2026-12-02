@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade 6</title>
+    <link rel="stylesheet" href="atividade6.css">
+</head>
+
+<body>
+
+    <section>
+
+        <p>os elementos ficam um embaixo do outro porque são divs normais em bloco e estão no fluxo padrão do HTML</p>
+        <div class="box blue">1</div>
+        <div class="box green">2</div>
+        <div class="box red">3</div>
+        <div class="box yellow">4</div>
+
+        <p>aqui os elementos ficam lado a lado porque o container usa display flex, que organiza os itens em linha e faz
+            eles ocuparem o espaço igualmente</p>
+        <div class="container">
+            <div class="box2 blue">1</div>
+            <div class="box2 green">2</div>
+            <div class="box2 red">3</div>
+            <div class="box2 yellow">4</div>
+        </div>
+
+        <p>nesse os elementos são posicionados manualmente porque usam position absolute, saindo do fluxo normal e
+            ficando presos ao container com position relative</p>
+        <div class="container2">
+            <div class="box3 blue" id="box1">1</div>
+            <div class="box3 green" id="box2">2</div>
+            <div class="box3 red" id="box3">3</div>
+            <div class="box3 yellow" id="box4">4</div>
+            <div class="box3" id="box5">5</div>
+        </div>
+
+    </section>
+
+</body>
+
+</html>
